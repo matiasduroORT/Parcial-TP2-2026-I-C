@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "precio": 1200
+  },
+  {
+    "id": 2,
+    "nombre": "Heladera NO-FROST",
+    "precio": 5000,
+    "categoria": "Electrónica",
+    "stock": 3
+  },
+  {
+    "id": 3,
+    "nombre": "Armario Grande",
+    "precio": 4000,
+    "categoria": "Muebles",
+    "stock": 0
+  },
+  {
+    "id": 4,
+    "nombre": "Notebook",
+    "precio": 1500,
+    "categoria": "Tecnología",
+    "stock": 3
+  }
+]
